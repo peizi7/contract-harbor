@@ -1,0 +1,5 @@
+order_id,customer_id,order_total,currency,placed_at,is_priority
+O-1001,C-2001,128.50,USD,2026-06-09T10:15:00,true
+O-1002,C-2002,39.99,EUR,2026-06-09T11:20:00,false
+O-1003,C-2003,550.00,CNY,2026-06-09T12:25:00,true
+

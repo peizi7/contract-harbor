@@ -1,0 +1,3 @@
+{"order_id":"O-2001","customer_id":"C-3001","order_total":11.5,"currency":"USD","placed_at":"2026-06-09T10:15:00","is_priority":false}
+{"order_id":"O-2002","customer_id":"C-3002","order_total":22.0,"currency":"EUR","placed_at":"2026-06-09T11:15:00","is_priority":true}
+

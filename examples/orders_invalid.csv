@@ -1,0 +1,5 @@
+order_id,customer_id,order_total,currency,placed_at,is_priority,secret_token
+O-1001,C-2001,128.50,USD,2026-06-09T10:15:00,true,abc
+O-1001,C-2002,-9.99,AUD,not-a-date,false,def
+O-1003,,550.00,CNY,2026-06-09T12:25:00,maybe,ghi
+

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-harbor"
+version = "0.1.0"
+description = "Data intake contract validation engine with CLI and lightweight HTTP API"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [{ name = "Contract Harbor Maintainers" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+contract-harbor = "contract_harbor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["contract_harbor*"]
+
